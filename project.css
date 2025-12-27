@@ -8,11 +8,9 @@ body{
 .rr{
     color: white;
     text-decoration: solid;
-    
 }
 
 .navb{
-
     display: flex;
     width: 50vw;
     justify-content: space-between;
@@ -26,7 +24,7 @@ body{
     font-family: "Montserrat", sans-serif;
     text-transform: uppercase;
     z-index: 999 !important;
-    position: absolute;
+    position: fixed;
 }
 
 .logo{
@@ -41,8 +39,8 @@ body{
     z-index: -1;
     object-fit: cover;
     margin-top: -100px;
-    
 }
+
 .bottom{
 z-index: 1;
 color: white;
@@ -72,12 +70,13 @@ font-family: "Montserrat", sans-serif;
 .img-banner{
     display: grid;
     grid-template-columns: auto auto;
-    
 }
+
 .img-banner img{
     width: 100%;
     align-self: stretch;
 }
+
 .subscribe-section {
     background-color: #333333; 
     text-align: center; 
@@ -104,12 +103,14 @@ font-family: "Montserrat", sans-serif;
     text-transform: uppercase;
     font-size:large;
 }
+
 .footer{
  background-color: #111;
 padding: 60px 40px;
   color: #fff;
   font-family: Arial, sans-serif;
 }
+
 .footer-container {
   display: flex;
   justify-content: space-between;
@@ -150,12 +151,13 @@ padding: 60px 40px;
   display: flex;
   justify-content: center;
   margin-bottom: 30px;
-
 }
+
 .footer-text p{
     text-align: center;
     font-size: smaller;
 }
+
 .social-links a {
   color: #ccc;
   margin: 0 15px;
@@ -164,7 +166,6 @@ padding: 60px 40px;
 justify-content: space-between;
 text-align: center;
 font-size: large;
-
 }
 
 .social-links a:hover {
